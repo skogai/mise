@@ -46,3 +46,4 @@ comment.md
 /docs/.vitepress/showreel-bed/__pycache__/
 # scratch directory of the render:usage task
 /.render-usage.*/
+/.skogai/logs/event.jsonl
